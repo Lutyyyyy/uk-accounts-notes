@@ -1,0 +1,128 @@
+{
+  "file_name": "00000000_2020_EXAMPLE.pdf",
+  "company": "EXAMPLE TRADING LIMITED",
+  "year_end": "31 March 2020",
+  "currency": "GBP",
+  "unit": "1",
+  "has_notes": "yes",
+  "readable": "good",
+  "ai_tool": "none",
+  "comments": "Invented example. The printed notes skip number 4.",
+  "notes": [
+    {
+      "note_number": "1",
+      "note_title": "Accounting policies",
+      "pdf_page": 4,
+      "text": "The principal accounting policies adopted in the preparation of the financial statements are set out below.",
+      "tables": [],
+      "subsections": [
+        {
+          "heading": "Basis of preparation",
+          "pdf_page": 4,
+          "text": "The accounts have been prepared under the historical cost convention.",
+          "tables": []
+        },
+        {
+          "heading": "Depreciation",
+          "pdf_page": 5,
+          "text": "Depreciation is provided at the following annual rates:",
+          "tables": [
+            {
+              "label": "",
+              "unit": "",
+              "headers": [
+                "",
+                ""
+              ],
+              "rows": [
+                [
+                  "Plant and machinery",
+                  "25% reducing balance"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "note_number": "2",
+      "note_title": "Employees",
+      "pdf_page": 5,
+      "text": "The average number of employees during the year was 4 (2019: 3).",
+      "tables": [],
+      "subsections": []
+    },
+    {
+      "note_number": "3",
+      "note_title": "Creditors: amounts falling due within one year",
+      "pdf_page": 6,
+      "text": "",
+      "tables": [
+        {
+          "label": "",
+          "unit": "£",
+          "headers": [
+            "",
+            "2020 £",
+            "2019 £"
+          ],
+          "rows": [
+            [
+              "Convertible loan notes",
+              "50,000",
+              "-"
+            ],
+            [
+              "Trade creditors",
+              "12,340",
+              "(1,200)"
+            ],
+            [
+              "",
+              "62,340",
+              "(1,200)"
+            ]
+          ]
+        }
+      ],
+      "subsections": []
+    },
+    {
+      "note_number": "5",
+      "note_title": "Related party transactions",
+      "pdf_page": 6,
+      "text": "At the year end the company owed £5,000 to a director.",
+      "tables": [],
+      "subsections": []
+    }
+  ],
+  "directors_statements": [
+    {
+      "heading": "",
+      "pdf_page": 3,
+      "text": "For the year ended 31 March 2020 the company was entitled to exemption from audit under section 477 of the Companies Act 2006.\n\nThe directors acknowledge their responsibilities for complying with the requirements of the Act with respect to accounting records and the preparation of accounts.\n\nApproved by the board on 1 September 2020 and signed on its behalf by:\n\nA Example\nDirector",
+      "tables": []
+    }
+  ],
+  "directors_report": [
+    {
+      "heading": "",
+      "pdf_page": 2,
+      "text": "The directors present their report for the year ended 31 March 2020.",
+      "tables": []
+    },
+    {
+      "heading": "Principal activity",
+      "pdf_page": 2,
+      "text": "The principal activity of the company was the sale of examples.",
+      "tables": []
+    },
+    {
+      "heading": "Directors' responsibilities",
+      "pdf_page": 2,
+      "text": "The directors are responsible for preparing the report and the financial statements in accordance with applicable law and regulations.",
+      "tables": []
+    }
+  ]
+}

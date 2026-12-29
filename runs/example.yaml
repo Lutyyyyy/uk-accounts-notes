@@ -1,0 +1,22 @@
+# Sample settings of a run: only what differs from pipeline/config.yaml. Copy it and change the paths and texts.
+# Use:  python -m pipeline <step> --config runs/example.yaml
+# Paths may be absolute.
+paths:
+  pdf_dir: scans                # the scans, named CRN_year_transaction.pdf
+  metadata_csv: filings.csv     # the filing list (Companies House filing-history columns)
+  data_dir: data
+
+helper:
+  use: false                    # true: the export takes results_helped/
+
+# Texts of the finished package (release/). Everything below is a placeholder.
+release:
+  name: my_dataset
+  exports: exports              # folder in data_dir
+  title: Title of the dataset
+  subtitle: One line on what it is.
+  version: Version and date
+  stata_label: Short label
+  contents: What the dataset holds, and what it leaves out.
+  hand_check:
+    seed: 1

@@ -1,0 +1,26 @@
+.venv
+.env
+.DS_Store
+__pycache__/
+.pytest_cache/
+*.pdf
+*.zip
+original_data
+benchmark
+/data
+Task.md
+tmp/.truth*
+/review
+/archive
+figures/source/*.html
+
+*.docx
+report/source/pictures/
+report/pictures/
+report/*.md
+
+# answer keys and scores: never in git
+/eval/
+/eval_*/
+tmp/eval/
+/tmp/

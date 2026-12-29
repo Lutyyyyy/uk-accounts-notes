@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1534 545" font-family="-apple-system,Helvetica Neue,Arial,sans-serif" fill="#1b2733"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222"/></marker></defs><rect width="1534" height="545" fill="#fff"/><rect x="16" y="16" width="1502" height="334" rx="34" fill="none" stroke="#222" stroke-width="2" stroke-dasharray="9 7"/><text x="44" y="54" font-size="20" font-weight="600">On one Mac</text>
+<path d="M212 195H238V135H266" fill="none" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<path d="M238 195V255H266" fill="none" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<path d="M493 135H520V195H547" fill="none" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<path d="M493 255H520V195" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M774 195H818" fill="none" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<path d="M1012 195H1056" fill="none" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<path d="M1265 195H1309" fill="none" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<path d="M1126 247V418" fill="none" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<path d="M1196 420V249" fill="none" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="143" width="172" height="104" rx="12" fill="#fff" stroke="#222" stroke-width="2"/><g transform="translate(52,175.0)"><path d="M6 2h17l9 9v27H6z" fill="#fff" stroke="#c0392b" stroke-width="2.5"/><path d="M23 2v9h9" fill="none" stroke="#c0392b" stroke-width="2.5"/><text x="19" y="30" font-size="11" font-weight="700" text-anchor="middle" fill="#c0392b">PDF</text></g>
+<text x="99" y="178.0" font-size="21" font-weight="600">Scans</text>
+<text x="99" y="202.0" font-size="17" fill="#4c5a67">170,000+</text>
+<text x="99" y="226.0" font-size="17" fill="#4c5a67">PDFs</text>
+<rect x="268" y="83" width="225" height="104" rx="12" fill="#fff" stroke="#222" stroke-width="2"/><g transform="translate(280,115.0)"><path d="M1 20Q19 -1 37 20Q19 41 1 20z" fill="#fff" stroke="#257de0" stroke-width="2.5"/><circle cx="19" cy="20" r="7" fill="#257de0"/></g>
+<text x="327" y="130.0" font-size="21" font-weight="600">Tesseract</text>
+<text x="327" y="154.0" font-size="17" fill="#4c5a67">first reading</text>
+<rect x="268" y="203" width="225" height="104" rx="12" fill="#fff" stroke="#222" stroke-width="2"/><g transform="translate(280,235.0)"><path d="M1 20Q19 -1 37 20Q19 41 1 20z" fill="#fff" stroke="#257de0" stroke-width="2.5"/><circle cx="19" cy="20" r="7" fill="#257de0"/></g>
+<text x="327" y="250.0" font-size="21" font-weight="600">Apple Vision</text>
+<text x="327" y="274.0" font-size="17" fill="#4c5a67">second reading</text>
+<rect x="549" y="125" width="225" height="140" rx="12" fill="#fff" stroke="#222" stroke-width="2"/><g transform="translate(561,175.0)"><circle cx="16" cy="17" r="12" fill="#fff" stroke="#f47230" stroke-width="3"/><path d="M25 26l10 10" stroke="#f47230" stroke-width="5" stroke-linecap="round"/><path d="M10 14h12M10 20h12" stroke="#f47230" stroke-width="2.5"/></g>
+<text x="608" y="166.0" font-size="21" font-weight="600">Compare</text>
+<text x="608" y="190.0" font-size="17" fill="#4c5a67">where they differ:</text>
+<text x="608" y="214.0" font-size="17" fill="#4c5a67">enlarge the spot,</text>
+<text x="608" y="238.0" font-size="17" fill="#4c5a67">read a third time</text>
+<rect x="820" y="143" width="192" height="104" rx="12" fill="#fff" stroke="#222" stroke-width="2"/><g transform="translate(832,175.0)"><rect x="2" y="5" width="34" height="30" rx="3" fill="#fff" stroke="#257de0" stroke-width="2.5"/><path d="M2 14h34M2 24h34M15 5v30" stroke="#257de0" stroke-width="2.5"/></g>
+<text x="879" y="178.0" font-size="21" font-weight="600">Rules</text>
+<text x="879" y="202.0" font-size="17" fill="#4c5a67">find the notes,</text>
+<text x="879" y="226.0" font-size="17" fill="#4c5a67">rebuild tables</text>
+<rect x="1058" y="143" width="207" height="104" rx="12" fill="#fff" stroke="#222" stroke-width="2"/><g transform="translate(1070,175.0)"><circle cx="19" cy="20" r="17" fill="#1f7a4d"/><path d="M10 20l7 7 12-14" fill="none" stroke="#fff" stroke-width="4"/></g>
+<text x="1117" y="178.0" font-size="21" font-weight="600">Checks</text>
+<text x="1117" y="202.0" font-size="17" fill="#4c5a67">sums, next year,</text>
+<text x="1117" y="226.0" font-size="17" fill="#4c5a67">label per note</text>
+<rect x="1311" y="143" width="183" height="104" rx="12" fill="#fff" stroke="#222" stroke-width="2"/><g transform="translate(1323,175.0)"><g fill="#fff" stroke="#6a4ce2" stroke-width="2.5"><path d="M4 8v24c0 7 30 7 30 0V8"/><ellipse cx="19" cy="8" rx="15" ry="5.5"/><path d="M4 16c0 7 30 7 30 0M4 24c0 7 30 7 30 0"/></g></g>
+<text x="1370" y="178.0" font-size="21" font-weight="600">Dataset</text>
+<text x="1370" y="202.0" font-size="17" fill="#4c5a67">CSV, Excel,</text>
+<text x="1370" y="226.0" font-size="17" fill="#4c5a67">Stata</text>
+<rect x="1058" y="420" width="207" height="104" rx="12" fill="#fff" stroke="#222" stroke-width="2"/><g transform="translate(1070,452.0)"><g stroke="#0f8f78" stroke-width="2.5" stroke-linecap="round"><path d="M19 9V3"/><rect x="4" y="9" width="30" height="24" rx="7" fill="#fff"/><path d="M1 18v7M37 18v7M14 27h10"/></g><circle cx="19" cy="3" r="2.5" fill="#0f8f78"/><circle cx="13" cy="19" r="2.8" fill="#0f8f78"/><circle cx="25" cy="19" r="2.8" fill="#0f8f78"/></g>
+<text x="1117" y="467.0" font-size="21" font-weight="600">LLM</text>
+<text x="1117" y="491.0" font-size="17" fill="#4c5a67">optional helper</text>
+<text x="1112" y="392" font-size="17" text-anchor="end">doubtful spots only</text><text x="1211" y="382" font-size="17">answers, used only if a</text><text x="1211" y="402" font-size="17">reading or a sum agrees</text></svg>

@@ -1,0 +1,60 @@
+# All settings and thresholds. Paths are relative to the project root.
+profile: uk_notes
+source: ch_folder
+
+paths:
+  pdf_dir: scans
+  metadata_csv: filings.csv
+  data_dir: data            # index.sqlite, pages/, results/, exports/
+
+export:
+  compress: true            # CSV written as <name>.csv.gz
+  excel: [filings]          # notes and note_figures exceed Excel's row limit at 170k filings
+
+ocr:
+  dpi: 300                  # 200 is faster but loses note numbers and dashes: notes 100 -> 94% on files 11-20
+  psm: 4                    # measured: 98% of figures found, against 95.5-97% for the default mode
+  lang: eng
+  workers: 8
+  page_timeout_seconds: 120
+  rotation_retry_min_mean_conf: 60
+  rotation_retry_min_words: 15
+  margin_width_share: 0.17
+  margin_psm: 6
+
+second_ocr:
+  mode: vision              # off | vision (Apple Vision, macOS only, free)
+  dpi: 300
+  margin_width_share: 0.24  # a lone note number is accepted only this far left
+  min_overlap: 0.5          # share of the smaller word box that must overlap to be the same word
+  nil_dashes: true          # look at the pixels of empty table cells for a nil dash both OCRs missed
+
+sample:
+  size: 300
+  years_2009_2014: 150
+  seed: 20261219
+  must_include: data/must_include.csv   # the 50 benchmark filings
+
+checks:
+  min_mean_conf: 70         # mean word confidence on notes pages
+  min_figure_conf: 70       # a figure below this that no second reading confirms is flagged
+  very_long_note_words: 2500 # beyond this, a missed note heading is likely
+  confirm_notes: true       # "good" only if the second reading alone gives the same note, else "likely"
+  compare_years: true       # compare each filing with the same company's next year, if both are there
+
+llm:
+  mode: "off"               # off | haiku
+  model: claude-haiku-5-5
+  # Settings of the local model (decider/local.py), independent of mode.
+  local_model: qwen3.5:9b
+  ollama_url: http://localhost:11434
+  num_ctx: 16384
+  max_usd: 10.0
+  batch_discount: 0.5
+  usd_per_mtok_in: 0.10
+  usd_per_mtok_out: 0.50
+  max_tokens: 4096
+  batch_size: 2000          # Anthropic batch limit; smaller values simplify recovery
+
+helper:                     # pipeline/helper: a model looks at the doubtful spots of "check" notes
+  use: false                # true: the export takes results_helped/ where it exists; results/ always stays as it is

@@ -1,0 +1,23 @@
+structure:
+  tidy: true                   # clean stray marks, split columns and headings caught in tables
+  directors: true
+  heading_left_ratio: 0.24
+  note_header_top_ratio: 0.22
+  max_heading_words: 18
+  paragraph_gap_ratio: 1.15
+  table_gap_ratio: 0.020
+  table_soft_gap_ratio: 0.010
+  table_right_ratio: 0.26
+  column_tolerance_ratio: 0.035
+  header_word_gap_ratio: 0.004
+  header_edge_ratio: 0.40
+  furniture_top_ratio: 0.18
+  fuzzy_header_similarity: 0.88
+  ocr_dash_max_conf: 50
+  missing_heading_left_tolerance_ratio: 0.050
+  missing_heading_gap_ratio: 0.65
+  ocr_money_normalize_min_peers: 1
+  directors_heading_max_words: 12
+
+checks:
+  keywords: [convertible, loan note]

@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>{{title}}: dataset at a glance</title><style>
+@page{size:A4;margin:0}*{box-sizing:border-box}body{margin:0;width:210mm;height:295mm;padding:7mm 13mm;font:8.8pt/1.28 "Helvetica Neue",Arial,sans-serif;color:#1d2733;-webkit-print-color-adjust:exact}
+h1{font-size:19pt;margin:0 0 1mm;letter-spacing:-.2px}h2{font-size:11pt;margin:2.5mm 0 .8mm;color:#1f4e79}p{margin:0 0 1.5mm}.sub{color:#55616e}
+.k{display:flex;gap:3mm;margin-top:2.5mm}.k div{flex:1;background:#eef3f8;border-radius:2mm;padding:2.2mm 3mm;font-size:8.6pt;color:#55616e}.k b{display:block;font-size:15pt;color:#1f4e79;line-height:1.2}
+table{border-collapse:collapse;width:100%;font-size:8.6pt}th{text-align:left;color:#55616e;font-weight:600}td,th{border-bottom:.2mm solid #d5dce3;padding:.6mm 2mm .6mm 0;vertical-align:top}.n{text-align:right;padding-right:4mm;white-space:nowrap}
+.bar{display:flex;height:7mm;border-radius:1mm;overflow:hidden;color:#fff;font-weight:600;font-size:9pt;line-height:7mm;gap:.5mm}.bar span{padding-left:2mm}
+.two{display:flex;gap:7mm}.two>div{flex:1}ul{margin:0;padding-left:4mm}li{margin-bottom:.5mm}img{display:block;width:88%;border:.2mm solid #d5dce3;padding:1mm}.ex td,.ex th{font-size:8pt;padding-top:.3mm;padding-bottom:.3mm}
+i.s{display:inline-block;width:2.8mm;height:2.8mm;border-radius:.6mm;margin-right:1.5mm}code{font-size:8.8pt}
+</style><body>
+<h1>{{title}}</h1>
+<p class="sub">{{subtitle}} {{version}}.</p>
+<div class="k"><div><b>{{filings}}</b>filings</div><div><b>{{companies}}</b>companies</div><div><b>{{years}}</b>accounting years</div><div><b>{{notes}}</b>notes</div><div><b>{{figures_short}}</b>table figures</div></div>
+<h2>What is in it</h2>
+<p>{{contents}}</p>
+<table><tr><th>File</th><th>One row is</th><th class="n">Rows</th><th>Main columns</th></tr>
+<tr><td><b>filings</b></td><td>a filing</td><td class="n">{{filings}}</td><td>company, year, period end, status, number of notes per label, missing notes</td></tr>
+<tr><td><b>notes</b></td><td>a note, or a part of one</td><td class="n">{{note_rows}}</td><td>note number, heading, subheading, full text, page, label and reasons</td></tr>
+<tr><td><b>note_figures</b></td><td>a figure in a table</td><td class="n">{{figure_rows}}</td><td>row name, column name, amount as printed, amount as a number, currency</td></tr></table>
+<p style="margin-top:1.5mm"><code>FilingID</code> links the three files. Formats: CSV and Stata; <code>filings</code> also in Excel.</p>
+<!--if example-->
+<h2>Example: from the scan to the data</h2>
+<div class="two" style="align-items:center"><div><img src="example.png"><span class="sub" style="font-size:8pt">{{example_caption}}</span></div><div>
+<table class="ex"><tr><th>Section</th><th>LineItem</th><th>Column</th><th class="n">Value</th></tr>{{example_rows}}</table><span class="sub" style="font-size:8pt">{{example_more}}</span></div></div>
+<!--end-->
+<h2>How far to trust a note</h2>
+<div class="bar"><span style="width:{{good_share}}%;background:#1f6f54">good {{good_share}}%</span><span style="width:{{likely_share}}%;background:#3f77ad">likely {{likely_share}}%</span><span style="width:3.8%;background:#b4531f;padding-left:.5mm;font-size:8pt">{{check_share}}%</span></div>
+<table style="margin-top:1mm"><tr><th style="width:17mm">Label</th><th>What it means</th><!--if measured--><th class="n">Fully correct</th><th class="n">Likely range</th><!--end--></tr>
+<tr><td><i class="s" style="background:#1f6f54"></i><b>good</b></td><td>Two separate readings of the page give the same note; no fault found.</td><!--if measured--><td class="n"><b>{{good_right}}</b> ({{good_count}})</td><td class="n">{{good_range}}</td><!--end--></tr>
+<tr><td><i class="s" style="background:#3f77ad"></i><b>likely</b></td><td>No fault found or the doubt was settled, but the note is not fully confirmed.</td><!--if measured--><td class="n"><b>{{likely_right}}</b> ({{likely_count}})</td><td class="n">{{likely_range}}</td><!--end--></tr>
+<tr><td><i class="s" style="background:#b4531f"></i><b>check</b></td><td>A fault is suspected; the reason is given. Look at the scan first.</td><!--if measured--><td class="n"><b>{{check_right}}</b> ({{check_count}})</td><td class="n">{{check_range}}</td><!--end--></tr>
+<!--if measured--><tr><td><b>All notes</b></td><td>Weighted by how common each label is.</td><td class="n"><b>{{all}}</b></td><td class="n">{{all_range}}</td></tr><!--end--></table>
+<!--if measured-->
+<p style="margin-top:1mm"><b>How this was measured:</b> a person compared {{checked}} random notes from {{checked}} companies with the scans, without seeing the labels. A wrong figure, name or text made a note wrong{{slips}}. The companies had been kept aside while the rules were written.</p>
+<!--end-->
+<!--if strict-->
+<p><b>A stricter test gave less:</b> against exact answer keys for {{strict_filings}} other filings ({{strict_notes}} notes), {{strict_right}} notes ({{strict_share}}) were fully correct, or {{strict_weighted}} weighted by label (likely range {{strict_range}}). It compares every row and column name with the key, so it also catches slips that are easy to miss by eye. Check the scan where a single figure or name matters. {{strict_note}}</p>
+<!--end-->
+<p><b>Not found:</b> {{missing}} more notes ({{missing_share}}%) must exist but were not found. They are listed as <b>missing</b>.</p>
+<!--if helper-->
+<h2>What the language model Haiku added</h2>
+<p>{{helper}}</p>
+<table><tr><th></th><th class="n">Without Haiku</th><th class="n">With Haiku</th></tr>
+{{comparison}}</table>
+<!--end-->
+<div class="two"><div><h2>How it was made</h2><ul><li>Two text recognition programs read all {{pages}} pages on our own computer.</li><li>Fixed rules find the notes and rebuild the tables.</li><li>Checks compare the two readings, the sums and the same company’s other years.</li><!--if helper--><li>Haiku helped with the doubtful places only.</li><!--end--></ul></div>
+<div><h2>Good to know</h2><ul><li>Names are as printed: “Trade debtors” and “Debtors: trade” are not merged.</li><li>The year of a column (<code>ColumnYear</code>) is filled for {{column_year_share}}% of figures. It is empty where no year was found in the column name.</li><li>{{no_notes}} filings have no notes{{no_notes_kind}}.</li><li>For one filing per company and period, keep <code style="white-space:nowrap">Preferred = 1</code> ({{preferred}} filings).</li></ul></div></div>
+</body></html>

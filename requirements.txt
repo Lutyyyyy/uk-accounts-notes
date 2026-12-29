@@ -1,0 +1,7 @@
+pymupdf
+lxml
+openpyxl
+anthropic
+pyyaml
+pytest
+numpy
